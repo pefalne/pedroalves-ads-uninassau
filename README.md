@@ -1,5 +1,8 @@
 # 👋 Olá, eu sou Pedro Alves!
 
+> Repositório migrado de `pedroalves-ads-uninassau` para `pefalne` em 01/12/2026, com todo o histórico de commits.
+
+
 🎓 Estudante de **Análise e Desenvolvimento de Sistemas** na  
 [UNINASSAU - Caruaru](https://www.uninassau.edu.br/)
 
